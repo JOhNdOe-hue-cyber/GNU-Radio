@@ -1,0 +1,18 @@
+# 1. Create the folders on your computer
+mkdir docs
+mkdir code
+mkdir data
+
+# 2. Put a file in each folder (ANY file)
+echo "Documentation goes here" > docs/README.md
+echo "Code goes here" > code/README.md
+echo "Data goes here" > data/README.md
+
+# 3. Add everything to Git
+git add .
+
+# 4. Commit
+git commit -m "Add project structure"
+
+# 5. Push to GitHub
+git push
