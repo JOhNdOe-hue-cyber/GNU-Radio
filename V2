@@ -1,7 +1,0 @@
-# In your local repo
-mkdir new-folder
-cd new-folder
-touch V2  # or any file
-git add .
-git commit -m "Add new folder"
-git push
