@@ -1,0 +1,55 @@
+# ── Excluded folders (large / local-only) ──
+archive/
+references/
+PlutoSDR_RTLSDR_Main/
+project-website-v2/
+Main_GNURadio_Flows/
+sdrpp_windows_x64/
+x86/
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# ── GNU Radio / Signal files ──
+*.bin
+*.dat
+*.raw
+
+# ── IDE ──
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+desktop.ini
+nul
+
+# ── Build artifacts ──
+build/
+dist/
+*.egg-info/
+node_modules/
+.next/
+
+# ── Tool artifacts ──
+.auto-claude/
+.git_bak_embedded/
+.worktrees/
+.zenflow/
+.superpowers/
+.pytest_cache/
+.ruff_cache/
+**/.claude/worktrees/
+
+# ── Run data ──
+**/run[0-9]*/

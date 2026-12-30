@@ -1,48 +1,85 @@
-# GNU-Radio
-ENGT 434/435W
-Senior Design Project
-Title: SDR Based Platform for Wireless Channel Models Performance Analysis
-The performance of digital communication systems is crucial to understanding the behavior
-of various modulation schemes in different scenarios and it would be at the core of deciding
-on the use of a specific communication model. This topic has been extensively investigated
-in the literature, with focus on channel modeling, modulation scheme analysis, and practical
-implementation. For undergraduate students, such topic would provide excellent motivation
-to develop an end-to-end communication system and use such hardware for testing the
-concepts learned in class. This will provide better understanding of the material learned, as
-well as a connection with the practical issues related to wireless communication systems.
-The goal of this project is to develop an end-to-end wireless link using the SDRs ADALMPLUTO (for transmitter) and RTL-SDR (for receiver) and use this platform to test and
-analyze various modulation methods, such as OFDM, which is central to modern standards
-such as 5G and Wi-Fi. To develop the project students will need basic hardware skills to
-build the Tx-Rx system, as well as MATLAB and GNU Radio programing skills.
-Deliverables by the end of ENGT 434:
-• Background development on basic communication systems, SDRs, modulation methods
-such as OFDM. Literature review on similar testbeds and performance analysis.
-• Prepare system design documentation: develop the system architecture, the list of
-components needed, a timeline of the overall project to completion, a plan for the testing
-and analysis expected to complete the project.
-Deliverables by the end of ENGT 435W:
-• Hardware Implementation: physical implementation of the transmitter-receiver system,
-using ADALM- Pluto and RTL-SDR.
-• Software Development: all code needed for system performance evaluation, which will
-involve both MATLAB for receiver-side analysis and channel simulations, and GNU
-Radio to manage the end-to-end link.
-• Testing and Analysis: Tests for various system performance parameters should be
-conducted, such as Bit Error Rate (BER), Signal-to-Noise Ratio (SNR), Peak-toAverage Power Ratio (PAPR). The final report should include details of how the testing
-was done and the results obtained. These should be compared with similar results found
-in the literature.
-• Final Report and Documentation: A comprehensive report summarizing the project
-objectives, methodology, findings, and recommendations. This report should include
-detailed documentation on system design, hardware and software implementation, testing
-procedures, and any modifications made throughout the project.
-• Presentation and Demonstration: A final presentation showcasing the project's goals,
-accomplishments, and future potential, accompanied by a live demonstration of the
-working SDR-based testbed system.
-Skills for project (you will either have to learn these skills or have them when you start
-to work on the project) and/or elective courses that should be/have been taken:
-• Basic knowledge of communication systems and modulation methods (background from
-EET312 and EET412 courses).
-• Basic programming skills.
-Approximate budget and funding source: $500, BCET
-Is this project multidisciplinary? No
-Number of students needed: 2 - 3
-Suggested by (Faculty): Popescu Supervised by (Faculty): Popescu
+# GNU Radio OFDM Communication System
+
+**ENGT 434/435W Senior Design Project** — *SDR-Based Platform for Wireless Channel Models Performance Analysis*.
+
+An end-to-end wireless communication testbed demonstrating Orthogonal Frequency Division Multiplexing (OFDM) data transmission and channel performance analysis using software-defined radio (SDR).
+
+## Overview
+
+This repository is the workspace hub for the GNU Radio OFDM system and its Next.js visualization dashboard. The full system implements an end-to-end OFDM transmitter and receiver chain featuring:
+
+- **Modulation:** BPSK, QPSK, 8PSK, and 16QAM
+- **Synchronization:** Schmidl & Cox timing and frequency synchronization with 4 pilot carriers
+- **Channel modeling:** AWGN and multipath fading
+- **Performance analysis:** BER, PAPR, SNR, and EVM metrics
+- **Interfaces:** Real-time 7-tab PyQt5 SDR dashboard and Next.js results website
+- **Deployment:** Single-machine loopback and two-laptop distributed TX/RX operation
+
+## Repository Contents
+
+| Path | Description |
+| --- | --- |
+| `project-website/` | Next.js dashboard for visualizing simulation and hardware test runs |
+| `.claude/` | Project-specific agent commands and GNU Radio/OFDM skills |
+| `CLAUDE.md` | Development conventions and environment notes |
+| `README.md` | Project overview and reference |
+
+> Large local-only folders (`archive/`, `references/`) and companion repositories (`PlutoSDR_RTLSDR_Main/`, `project-website-v2/`) are intentionally excluded via `.gitignore`.
+
+## Related Repositories
+
+- **[PlutoSDR_RTLSDR_Main](https://github.com/JOhNdOe-hue-cyber/PlutoSDR_RTLSDR_Main)** — Main OFDM SDR application, PyQt5 dashboard, metrics pipeline, and two-laptop operation
+- **[sdr-ofdm-wireless-channel-analysis](https://github.com/JOhNdOe-hue-cyber/sdr-ofdm-wireless-channel-analysis)** — Public senior design SDR/OFDM wireless channel analysis platform
+
+## Hardware & Requirements
+
+- **Transmitter:** Analog Devices ADALM-PLUTO (PlutoSDR)
+- **Receiver:** RTL-SDR
+- **SDR Environment:** GNU Radio 3.10.12.0 via [radioconda](https://github.com/ryanvolz/radioconda) (includes PyQt5, NumPy, SciPy; Windows 10/11)
+- **Web Dashboard:** Node.js 20+ (for `project-website/`)
+
+## OFDM Parameters
+
+| Parameter | Value |
+| --- | --- |
+| FFT Length | 64 |
+| Cyclic Prefix | 16 samples |
+| Center Frequency | 915 MHz |
+| Sample Rate | 2 MSps |
+| Occupied Carriers | 48 |
+| Pilot Carriers | 4 (-21, -7, 7, 21) |
+| Header Modulation | BPSK |
+| Payload Modulation | QPSK (configurable) |
+
+## Signal Flow
+
+```text
+TX: message.txt -> Stream to Tagged Stream -> OFDM TX -> Channel / PlutoSDR
+                                                              |
+RX: File Sink <- CRC Check <- OFDM RX <- Schmidl & Cox Sync <- RTL-SDR / Channel
+```
+
+## Performance Targets
+
+- **BER:** < 10^-3 at SNR > 10 dB
+- **PAPR:** 8-12 dB (typical for 64-subcarrier OFDM)
+
+## Quick Start (Web Dashboard)
+
+```bash
+cd project-website
+npm install
+npm run dev
+```
+
+For the GNU Radio SDR flowgraphs and PyQt5 dashboard, see [PlutoSDR_RTLSDR_Main](https://github.com/JOhNdOe-hue-cyber/PlutoSDR_RTLSDR_Main).
+
+## Resources
+
+- [GNU Radio Wiki](https://wiki.gnuradio.org/)
+- [GNU Radio API Docs](https://www.gnuradio.org/doc/doxygen/)
+- [PlutoSDR Wiki](https://wiki.analog.com/university/tools/pluto)
+
+## License
+
+Senior engineering project — Educational use.

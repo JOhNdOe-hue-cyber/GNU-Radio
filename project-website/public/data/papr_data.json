@@ -1,0 +1,10 @@
+{
+  "papr_overall_db": 13.890027056341644,
+  "papr_mean_db": 8.85869100815436,
+  "papr_max_db": 14.763347053867244,
+  "papr_min_db": 4.581999493132271,
+  "papr_std_db": 2.613555040269299,
+  "peak_power": 2981.6076082852674,
+  "avg_power": 121.74406042786843,
+  "num_symbols_analyzed": 600
+}

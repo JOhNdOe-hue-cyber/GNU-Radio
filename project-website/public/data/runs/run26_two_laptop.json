@@ -1,0 +1,18 @@
+{
+  "run_id": "run26_two_laptop",
+  "metadata": null,
+  "signal_quality": null,
+  "baseline": null,
+  "modulation": {
+    "header": null,
+    "payload": null
+  },
+  "constellation": null,
+  "spectrum": null,
+  "time_series": null,
+  "has_data": {
+    "constellation": false,
+    "spectrum": false,
+    "time_series": false
+  }
+}

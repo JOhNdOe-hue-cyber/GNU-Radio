@@ -1,0 +1,14 @@
+{
+  "run_id": "run7",
+  "metadata": null,
+  "signal_quality": null,
+  "baseline": null,
+  "constellation": null,
+  "spectrum": null,
+  "time_series": null,
+  "has_data": {
+    "constellation": false,
+    "spectrum": false,
+    "time_series": false
+  }
+}
