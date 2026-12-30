@@ -214,7 +214,7 @@ export default function HardwareSpectrumExplorer() {
       {/* ---------------------------------------------------------------- */}
       {/* Panel 1: Recharts LineChart                                       */}
       {/* ---------------------------------------------------------------- */}
-      <ResponsiveContainer width="100%" height={RECHARTS_HEIGHT}>
+      <ResponsiveContainer initialDimension={{ width: 600, height: 300 }} width="100%" height={RECHARTS_HEIGHT}>
         <LineChart
           data={chartData}
           margin={{ top: 8, right: 16, left: 8, bottom: 28 }}

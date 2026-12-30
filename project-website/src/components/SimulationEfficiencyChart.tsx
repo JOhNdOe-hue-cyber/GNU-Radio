@@ -88,7 +88,7 @@ export default function SimulationEfficiencyChart() {
         bits/s/Hz per channel model · Drag brush to zoom
       </p>
 
-      <ResponsiveContainer width="100%" height="88%">
+      <ResponsiveContainer initialDimension={{ width: 600, height: 300 }} width="100%" height="88%">
         <LineChart
           data={chartData}
           margin={{ top: 8, right: 60, left: 24, bottom: 28 }}

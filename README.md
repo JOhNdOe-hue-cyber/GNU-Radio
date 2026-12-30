@@ -20,8 +20,6 @@ This repository is the workspace hub for the GNU Radio OFDM system and its Next.
 | Path | Description |
 | --- | --- |
 | `project-website/` | Next.js dashboard for visualizing simulation and hardware test runs |
-| `.claude/` | Project-specific agent commands and GNU Radio/OFDM skills |
-| `CLAUDE.md` | Development conventions and environment notes |
 | `README.md` | Project overview and reference |
 
 > Large local-only folders (`archive/`, `references/`) and companion repositories (`PlutoSDR_RTLSDR_Main/`, `project-website-v2/`) are intentionally excluded via `.gitignore`.

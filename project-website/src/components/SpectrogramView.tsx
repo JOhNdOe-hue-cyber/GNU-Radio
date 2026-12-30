@@ -183,7 +183,7 @@ export default function SpectrogramView() {
 
       {/* Chart */}
       <div style={{ height: 280 }} className="w-full">
-        <ResponsiveContainer width="100%" height="100%">
+        <ResponsiveContainer initialDimension={{ width: 600, height: 300 }} width="100%" height="100%">
           <BarChart
             data={spectrumData}
             barCategoryGap={0}

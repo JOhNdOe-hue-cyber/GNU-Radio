@@ -115,7 +115,6 @@ project-website/
 │   │   ├── ber_data.json
 │   │   └── papr_data.json
 │   └── references/               # PDF documentation
-├── .agent/                       # Claude Code skills
 └── tests/                        # Playwright E2E tests
 ```
 
@@ -318,5 +317,4 @@ Spring 2026
 - **Vercel** - Hosting and deployment
 - **Recharts** - Data visualization
 - **Tailwind CSS** - Styling framework
-- **Claude Sonnet 4.5** - Development assistance
 - **GNU Radio Project** - OFDM backend implementation

@@ -155,7 +155,7 @@ export default function BERChart() {
         Drag the brush below to zoom · Select a channel model above to highlight
       </p>
 
-      <ResponsiveContainer width="100%" height="90%">
+      <ResponsiveContainer initialDimension={{ width: 600, height: 300 }} width="100%" height="90%">
         <LineChart
           data={chartData}
           margin={{ top: 8, right: 60, left: 24, bottom: 30 }}

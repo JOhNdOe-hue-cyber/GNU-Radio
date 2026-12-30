@@ -42,14 +42,10 @@ node_modules/
 .next/
 
 # ── Tool artifacts ──
-.auto-claude/
 .git_bak_embedded/
 .worktrees/
-.zenflow/
-.superpowers/
 .pytest_cache/
 .ruff_cache/
-**/.claude/worktrees/
 
 # ── Run data ──
 **/run[0-9]*/

@@ -292,7 +292,7 @@ blocks:
     alias: ''
     append: 'False'
     comment: ''
-    file: C:\Users\balfo\OneDrive\Desktop\GNU Radio\File_sink\test_RX.bin
+    file: ./test_RX.bin
     type: byte
     unbuffered: 'False'
     vlen: '1'
@@ -310,7 +310,7 @@ blocks:
     alias: ''
     begin_tag: pmt.PMT_NIL
     comment: ''
-    file: C:\Users\balfo\OneDrive\Desktop\GNU Radio\File_sink\test_TX.bin
+    file: ./test_TX.bin
     length: '0'
     maxoutbuf: '0'
     minoutbuf: '0'

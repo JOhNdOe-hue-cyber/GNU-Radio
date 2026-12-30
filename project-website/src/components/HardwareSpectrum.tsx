@@ -98,7 +98,7 @@ export default function HardwareSpectrum() {
 
   return (
     <div className="bg-white dark:bg-slate-900 p-6 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 transition-colors">
-      <ResponsiveContainer width="100%" height={400}>
+      <ResponsiveContainer initialDimension={{ width: 600, height: 300 }} width="100%" height={400}>
         <LineChart data={chartData} margin={{ top: 20, right: 30, left: 20, bottom: 20 }}>
           <defs>
             <linearGradient id="spectrumGradient" x1="0" y1="0" x2="0" y2="1">

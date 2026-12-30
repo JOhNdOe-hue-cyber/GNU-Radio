@@ -310,7 +310,7 @@ export default function TimeSeriesExplorer() {
       />
 
       {/* Chart */}
-      <ResponsiveContainer width="100%" height={320}>
+      <ResponsiveContainer initialDimension={{ width: 600, height: 300 }} width="100%" height={320}>
         <ComposedChart
           data={chartData}
           margin={{ top: 10, right: 30, left: 10, bottom: 30 }}

@@ -68,7 +68,7 @@ export default function CCDFPlot() {
       </p>
 
       <div style={{ height: 310 }} className="w-full">
-        <ResponsiveContainer width="100%" height="100%">
+        <ResponsiveContainer initialDimension={{ width: 600, height: 300 }} width="100%" height="100%">
           <LineChart
             data={data}
             margin={{ top: 8, right: 30, left: 24, bottom: 28 }}
